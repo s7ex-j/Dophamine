@@ -1,0 +1,42 @@
+{
+  "format": "dophamine-routine",
+  "version": 1,
+  "meta": { "name": "Torso y pierna, 4 días" },
+  "settings": { "progression": true, "weeks": 6, "deload": true },
+  "days": {
+    "mon": {
+      "name": "Torso A",
+      "exercises": [
+        { "exercise": "Press de banca", "sets": 4, "reps": "6-8", "rir": 2, "rest_seconds": 150, "start_kg": 60 },
+        { "exercise": "Remo con barra", "sets": 4, "reps": "8-10", "rir": 2, "rest_seconds": 120 },
+        { "exercise": "Press militar con mancuernas", "sets": 3, "reps": "8-12", "rir": 2 },
+        { "exercise": "Jalón al pecho", "sets": 3, "reps": "10-12", "rir": 1, "note": "Agarre algo más ancho que los hombros" }
+      ]
+    },
+    "tue": {
+      "name": "Pierna A",
+      "exercises": [
+        { "exercise": "Sentadilla", "sets": 4, "reps": "5-7", "rir": 2, "rest_seconds": 180, "start_kg": 70 },
+        { "exercise": "Peso muerto rumano", "sets": 3, "reps": "8-10", "rir": 2, "rest_seconds": 150 },
+        { "exercise": "Prensa de piernas", "sets": 3, "reps": "10-12", "rir": 1 },
+        { "exercise": "Elevación de talones de pie", "sets": 3, "reps": "12-15", "rir": 1, "rest_seconds": 60 }
+      ]
+    },
+    "thu": {
+      "name": "Torso B",
+      "exercises": [
+        { "exercise": "Press inclinado con mancuernas", "sets": 4, "reps": "8-10", "rir": 2 },
+        { "exercise": "Remo en polea baja", "sets": 3, "reps": "10-12", "rir": 2 },
+        { "exercise": "Curl de bíceps con barra", "sets": 3, "reps": "10-12", "rir": 1, "rest_seconds": 75 }
+      ]
+    },
+    "fri": {
+      "name": "Pierna B",
+      "exercises": [
+        { "exercise": "Peso muerto", "sets": 3, "reps": "4-6", "rir": 2, "rest_seconds": 180 },
+        { "exercise": "Zancadas con mancuernas", "sets": 3, "reps": "10", "rir": 2, "note": "10 por pierna" },
+        { "exercise": "Curl femoral tumbado", "sets": 3, "reps": "10-12", "rir": 1 }
+      ]
+    }
+  }
+}
