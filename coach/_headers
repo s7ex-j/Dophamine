@@ -1,0 +1,8 @@
+# Cabeceras para cuando el panel salga de GitHub Pages (Cloudflare Pages y Netlify leen este archivo).
+# GitHub Pages lo ignora; mientras tanto, src/main.tsx no deja mostrar el panel dentro de otra página.
+/*
+  Content-Security-Policy: frame-ancestors 'none'
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
