@@ -6,6 +6,7 @@
   "days": {
     "mon": {
       "name": "Torso A",
+      "focus": ["chest", "back", "shoulders"],
       "exercises": [
         { "exercise": "Press de banca", "sets": 4, "reps": "6-8", "rir": 2, "rest_seconds": 150, "start_kg": 60 },
         { "exercise": "Remo con barra", "sets": 4, "reps": "8-10", "rir": 2, "rest_seconds": 120 },
@@ -15,27 +16,30 @@
     },
     "tue": {
       "name": "Pierna A",
+      "focus": ["legs", "glutes"],
       "exercises": [
         { "exercise": "Sentadilla", "sets": 4, "reps": "5-7", "rir": 2, "rest_seconds": 180, "start_kg": 70 },
         { "exercise": "Peso muerto rumano", "sets": 3, "reps": "8-10", "rir": 2, "rest_seconds": 150 },
-        { "exercise": "Prensa de piernas", "sets": 3, "reps": "10-12", "rir": 1 },
+        { "exercise": "Prensa de piernas", "sets": 3, "reps": "10-12", "rir": 1, "start_kg": 100, "note": "start_kg son solo los discos" },
         { "exercise": "Elevación de talones de pie", "sets": 3, "reps": "12-15", "rir": 1, "rest_seconds": 60 }
       ]
     },
     "thu": {
       "name": "Torso B",
+      "focus": ["chest", "back", "biceps"],
       "exercises": [
-        { "exercise": "Press inclinado con mancuernas", "sets": 4, "reps": "8-10", "rir": 2 },
+        { "exercise": "Press inclinado en multipower", "sets": 4, "reps": "8-10", "rir": 2, "start_kg": 40 },
         { "exercise": "Remo en polea baja", "sets": 3, "reps": "10-12", "rir": 2 },
         { "exercise": "Curl de bíceps con barra", "sets": 3, "reps": "10-12", "rir": 1, "rest_seconds": 75 }
       ]
     },
     "fri": {
       "name": "Pierna B",
+      "focus": ["legs", "glutes"],
       "exercises": [
         { "exercise": "Peso muerto", "sets": 3, "reps": "4-6", "rir": 2, "rest_seconds": 180 },
         { "exercise": "Zancadas con mancuernas", "sets": 3, "reps": "10", "rir": 2, "note": "10 por pierna" },
-        { "exercise": "Curl femoral tumbado", "sets": 3, "reps": "10-12", "rir": 1 }
+        { "exercise": "Curl de piernas tumbado", "sets": 3, "reps": "10-12", "rir": 1 }
       ]
     }
   }
