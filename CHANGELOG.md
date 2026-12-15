@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.51.0 - 2026-12-14
+
+- **Peso propio en todas las máquinas de fuerza:** antes solo preguntaban las que la app reconocía por el nombre, y algunas de discos se quedaban sin la pregunta (por ejemplo, "Press inclinado en máquina"). Ahora toda máquina de fuerza pregunta una vez cuánto pesa sin discos, con el valor de Matrix sugerido cuando lo hay y la opción "Es de torre (no suma)" para las de pasador. El cardio y las máquinas asistidas no preguntan.
+- **Core aparte en la rutina:** abdomen y oblicuos al final de los días que elijas, sin cambiar lo que entrena ese día. Se arma en Editar rutina ("Agregar core" y los días como botones), aparece al final de la sesión (se puede saltar), en Entreno y en Mi rutina, y va en el archivo de rutina con `"core"`. La plantilla lo trae de ejemplo.
+- **Torre real de cada máquina:** la carga sugerida usa los pesos que la torre de verdad tiene, aprendidos de lo que anotaste en dos entrenos o más (las torres no siempre suben parejo), con el motivo a la vista: "En tu torre no hay 36 kg: te dejo en 32 kg…".
+- **La serie que falta junta hoy y la vez pasada:** la carga y las repeticiones de cada serie salen de cómo te fue hoy y de la misma serie de la vez pasada (hoy pesa tres cuartos), y el texto dice las dos: "hiciste 25 × 11 (RIR 0); la vez pasada esta serie fue 25 × 7". En multipower y máquinas de discos, las cuentas usan la carga real (discos más barra o carro): antes usaban solo los discos.
+- **Discos de 2.5, 5, 10 y 20 kg:** en multipower y máquinas de discos, la carga sube y baja de a 5 kg (un par de 2.5) y el calentamiento solo propone pesos que se pueden armar. El máximo estimado ya no muestra decimales sueltos (salía "27.900000000000002 kg de discos"): da los discos redondeados y de dónde sale (hoy o la fecha de esa serie).
+- **Hammer y convergentes sin peso propio:** no preguntan cuánto pesa la máquina; se anotan los discos.
+- **Datos del ejercicio en un recuadro:** el peso de la barra, el calentamiento sugerido y el máximo estimado pasan de letra chica a filas legibles, con "Cambiar" al lado.
+- **Entreno en plena rutina, rediseñado:** la foto del ejercicio pasa a miniatura (se agranda al tocarla) y arriba queda la serie que toca en tres números grandes, con el porqué en letra normal. El peso de la barra y las muñequeras (o straps y cinturón) entran en la misma tarjeta, con su interruptor. Debajo, las series del ejercicio, el máximo estimado y el ejercicio que viene. En plena serie, el reloj va dentro de un anillo, con el objetivo, la serie anterior y la de la vez pasada. El descanso tiene pantalla propia: el reloj grande, −15, +15 y Saltar, la serie que sigue y lo que falta del día.
+- **Pregunta de la torre con tus pesos:** si la torre no tiene el peso sugerido, ofrece los que ya usaste en ella (el de abajo y el de arriba) con sus repeticiones.
+- **Colores:** pantalla nueva en Más, con siete temas (se suman Océano, Lavanda y Ámbar) y "Mi color": cualquier tono, fondo oscuro o claro y fondo negro, azul noche o grafito, con una vista previa antes de guardarlo. Los colores de los datos (proteína, carbos, grasas) no cambian y el texto siempre se lee (contraste comprobado en cada tono).
+- **Descanso entre lados:** en los ejercicios por lado, entre el izquierdo y el derecho de la misma serie el descanso es corto (30 s; 20 s en el calentamiento) y el normal llega al terminar los dos.
+- **Texto repetido:** "Con con muñequeras…" decía "con" dos veces.
+- **Corregir una serie hecha:** dejar las repeticiones vacías al corregir ya no las cambia por las sugeridas.
+- **Dieta:** la tarjeta del Panel tiene "Registrar" y "Comí otra cosa" lado a lado; el segundo abre "Agregar alimento" en esa misma comida, y un alimento en 0 g ya no se registra.
+- **Se quitó el apartado de salud** (alergias, intolerancias, condiciones y análisis): marcaba, por ejemplo, la leche sin lactosa como lactosa. Ya no está en Más, en Mi dieta ni en la evaluación, el asesor de la dieta no lo usa y "Todos mis datos" ya no lo incluye.
+- **El descanso al pasar de ejercicio:** al terminar la última serie de un ejercicio a un brazo (con 30 o 40 s entre lados), el descanso ya no se queda en esos segundos: se toma el del ejercicio que sigue si es más largo.
+- **Las flechas de cargas cuentan igual que la sesión:** el cambio del 1RM estimado de cada ejercicio suma el peso propio de la máquina y las repeticiones en reserva, como el resto de la app. Antes, 25 × 11 sin reserva podía marcar una bajada frente a 25 × 9 con 2 en reserva.
+- **Cuello:** grupo muscular propio, con su color en la silueta y en el calendario, y se puede elegir tocando el cuello en Editar rutina. Se suman flexión y extensión de cuello con disco, extensión con arnés, flexión lateral con banda y máquina de cuello; los ejercicios de cuello del catálogo ampliado dejan de contar como espalda alta.
+
 ## 0.50.0 - 2026-12-12
 
 - **Historial de entrenos en un calendario:** cada día entrenado se pinta con los colores de los músculos que trabajó (cuádriceps azul, glúteos morado, isquios verde…), repartidos según sus series. Al tocar un día se ve qué hiciste, con "Corregir este día" y "Borrar".

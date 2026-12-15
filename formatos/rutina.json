@@ -3,6 +3,14 @@
   "version": 1,
   "meta": { "name": "Torso y pierna, 4 días" },
   "settings": { "progression": true, "weeks": 6, "deload": true },
+  "core": {
+    "days": ["tue", "fri"],
+    "exercises": [
+      { "exercise": "Crunch en polea", "sets": 3, "reps": "10-15", "rir": 1, "rest_seconds": 60 },
+      { "exercise": "Plancha lateral", "sets": 2, "reps": "30", "rir": 1, "note": "Segundos por lado" },
+      { "exercise": "Pallof press", "sets": 2, "reps": "10-12", "rir": 1 }
+    ]
+  },
   "days": {
     "mon": {
       "name": "Torso A",
