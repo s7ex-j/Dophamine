@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.51.2 - sin publicar
+
+- **"+ Serie" con una carga coherente:** la serie de más ya no copia el porqué de otra (decía "Con 36.5 kg te salen 15" sobre una de 40 kg): lleva la carga de la última, el RIR del objetivo y se ajusta a cómo te fue hoy.
+- **Descanso con medida:** la alerta de bajada sube el descanso como mucho la mitad (de 1:15 a 1:45, de 2:00 a 3:00) y solo si queda alguna serie. Si en la última ya bajaste el peso, no propone otra serie más liviana.
+- **Ejercicios con el peso del cuerpo:** el crunch declinado y parecidos muestran "peso corporal" en vez de pedir una carga, progresan en repeticiones y lo que anotes en kg cuenta como peso extra (un disco, un chaleco).
+- **Orden de los ejercicios en plena sesión:** un ejercicio agregado entra justo después del que estás haciendo, y en "ver lista" cada ejercicio tiene flechas para subirlo o bajarlo.
+- **Reemplazos:** siempre ofrecen opciones (del mismo movimiento, luego del mismo músculo con tu equipo), con el dibujo, el equipo y el músculo de cada uno, y "Buscar en todo el catálogo" para elegir cualquier otro.
+- **Barra de macros del Panel:** al registrar la comida de tu dieta desde su tarjeta, la barra se pone al día en el momento. Antes recién cambiaba al entrar a las comidas del día y volver.
+- **Un verde más natural, y el mismo tono en todos los temas:** el acento de Bosque pasa del menta fosforescente a un esmeralda suave. Océano, Lavanda, Ámbar, Mi color y los rosas cambian de color pero llevan la misma saturación (42 %), así ninguno se ve neón. Los enlaces van en blanco: el color queda para el botón principal, lo elegido y el progreso.
+- **Editar rutina, más visual:** arriba se ve solo la parte del cuerpo que trabajas ese día, con cada músculo en su color. Los ejercicios van en una cuadrícula de fotos, dos por fila, numerados en su orden y con sus series, reps y RIR. Al tocar uno se abre una hoja para cambiar los números, cambiar el ejercicio, moverlo antes o después, o quitarlo.
+- **Ficha del ejercicio:** el cuerpo marca el músculo principal en su color y los que ayudan más suaves, con su nombre debajo. "Cómo se hace" va justo después, con cada paso numerado en un círculo, y los reemplazos muestran su dibujo y abren su ficha.
+- **Botones más compactos:** los botones principales bajan de alto (de 52 a 46) en toda la app.
+- **Core dentro del día:** un día que ya trae su ejercicio de abdomen no recibe el core aparte al final, y el core aparte se puede quitar en Editar rutina. Al reemplazar un ejercicio, el catálogo se abre en su grupo (un crunch, en core) y no en el del día.
+
+## 0.51.1 - sin publicar
+
+- **La alerta "Bajaste de una serie a otra" a un brazo:** ya no aparece en la pausa para cambiar de lado ni cuando bajaste el peso a propósito. Antes, pasar de 22.5 kg × 10 a 20 kg × 8 con uno en reserva proponía 3:00 de descanso. Con menos peso solo avisa si ni así llegaste al mínimo del rango yendo al límite.
+- **Descanso:** "A la serie" entra en el anillo, también con la letra grande del sistema, y "Listo" queda solo en el botón. Arriba se ve el dibujo y el nombre del ejercicio que toca.
+- **Máquinas con palanca o placa suelta:** después del salto de la torre, la app pregunta cuánto suma la palanca. Con una torre de 6 en 6 kg y una palanca de 2.3, propone 30, 32.3, 36 o 38.3 kg, y no 33.5. Se suma el salto de 6 kg a las opciones.
+- **Straps:** ya no se ofrecen en los pullovers ni en el jalón con brazos rectos, donde el agarre no es lo que limita.
+- **Ejercicios a un brazo por lado desde el inicio:** los que dicen "a un brazo" o "a una pierna" empiezan con izquierda y derecha, y cualquier ejercicio recuerda si la última vez lo anotaste por lado.
+- **Ejercicios nuevos:** curl estricto en polea con barra y a un brazo, y jalón en máquina de discos a un brazo, con agarre abierto o neutro.
+- **Cada curl en polea dice su accesorio:** "Curl en polea" (o "Curl con cable") pasa a "Curl de bíceps con barra en polea", "Curl de martillo en cable" a "Curl martillo con cuerda en polea" y "Curl de muñeca con cable" a "Curl de muñeca con barra en polea". El historial, la rutina y los respaldos anteriores pasan solos al nombre nuevo, y los nombres de antes siguen sirviendo para buscar.
+
 ## 0.51.0 - 2026-12-14
 
 - **Peso propio en todas las máquinas de fuerza:** antes solo preguntaban las que la app reconocía por el nombre, y algunas de discos se quedaban sin la pregunta (por ejemplo, "Press inclinado en máquina"). Ahora toda máquina de fuerza pregunta una vez cuánto pesa sin discos, con el valor de Matrix sugerido cuando lo hay y la opción "Es de torre (no suma)" para las de pasador. El cardio y las máquinas asistidas no preguntan.
