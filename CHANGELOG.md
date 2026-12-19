@@ -1,6 +1,11 @@
 # Changelog
 
-## 0.51.2 - sin publicar
+## 0.51.4 - sin publicar
+
+Incluye la 0.51.2 y la 0.51.3, que solo se usaron en pruebas (la compilación 5103 está en la prueba cerrada de Google Play con el nombre 0.51.2).
+
+- **Restaurar un respaldo al reinstalar:** la bienvenida tiene "¿Ya usabas Dophamine? Restaura tu respaldo", que abre el respaldo sin pasar por la evaluación y, al terminar, vuelve al Panel con tus datos. Antes, con la app recién instalada, no había forma de llegar al respaldo sin llenar el plan.
+- **Restaurar con aviso y más rápido:** mientras restaura se ve "Restaurando tus datos…" y el botón no se puede tocar dos veces; en el teléfono cada tabla se guarda con una sola sentencia preparada, varias veces más rápido con meses de registros.
 
 - **"+ Serie" con una carga coherente:** la serie de más ya no copia el porqué de otra (decía "Con 36.5 kg te salen 15" sobre una de 40 kg): lleva la carga de la última, el RIR del objetivo y se ajusta a cómo te fue hoy.
 - **Descanso con medida:** la alerta de bajada sube el descanso como mucho la mitad (de 1:15 a 1:45, de 2:00 a 3:00) y solo si queda alguna serie. Si en la última ya bajaste el peso, no propone otra serie más liviana.
