@@ -12,6 +12,7 @@
 - **Editar rutina, más visual:** arriba se ve solo la parte del cuerpo que trabajas ese día, con cada músculo en su color. Los ejercicios van en una cuadrícula de fotos, dos por fila, numerados en su orden y con sus series, reps y RIR. Al tocar uno se abre una hoja para cambiar los números, cambiar el ejercicio, moverlo antes o después, o quitarlo.
 - **Ficha del ejercicio:** el cuerpo marca el músculo principal en su color y los que ayudan más suaves, con su nombre debajo. "Cómo se hace" va justo después, con cada paso numerado en un círculo, y los reemplazos muestran su dibujo y abren su ficha.
 - **Botones más compactos:** los botones principales bajan de alto (de 52 a 46) en toda la app.
+- **Colores al cambiar de tema:** la figura del cuerpo, los macros de la semana, los nutrientes, lo que te falta comer y Agregar alimento ya no se quedan con los colores del tema oscuro al pasar al claro sin cerrar la app.
 - **Core dentro del día:** un día que ya trae su ejercicio de abdomen no recibe el core aparte al final, y el core aparte se puede quitar en Editar rutina. Al reemplazar un ejercicio, el catálogo se abre en su grupo (un crunch, en core) y no en el del día.
 
 ## 0.51.1 - sin publicar
