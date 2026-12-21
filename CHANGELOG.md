@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.51.4 - sin publicar
+## 0.51.4 - 2026-12-21
 
-Incluye la 0.51.2 y la 0.51.3, que solo se usaron en pruebas (la compilación 5103 está en la prueba cerrada de Google Play con el nombre 0.51.2).
+Incluye la 0.51.1, la 0.51.2 y la 0.51.3, que solo se usaron en pruebas (la compilación 5103 está en la prueba cerrada de Google Play con el nombre 0.51.2).
 
 - **Restaurar un respaldo al reinstalar:** la bienvenida tiene "¿Ya usabas Dophamine? Restaura tu respaldo", que abre el respaldo sin pasar por la evaluación y, al terminar, vuelve al Panel con tus datos. Antes, con la app recién instalada, no había forma de llegar al respaldo sin llenar el plan.
 - **Restaurar con aviso y más rápido:** mientras restaura se ve "Restaurando tus datos…" y el botón no se puede tocar dos veces; en el teléfono cada tabla se guarda con una sola sentencia preparada, varias veces más rápido con meses de registros.
@@ -21,7 +21,7 @@ Incluye la 0.51.2 y la 0.51.3, que solo se usaron en pruebas (la compilación 51
 - **Cargar un respaldo en iPhone o en la web:** el selector ya no filtra por tipo de archivo. Antes el iPhone dejaba en gris los respaldos con contraseña (`.doph`) y los que llegaban por WhatsApp o Drive sin su tipo.
 - **Core dentro del día:** un día que ya trae su ejercicio de abdomen no recibe el core aparte al final, y el core aparte se puede quitar en Editar rutina. Al reemplazar un ejercicio, el catálogo se abre en su grupo (un crunch, en core) y no en el del día.
 
-## 0.51.1 - sin publicar
+## 0.51.1 - solo en pruebas (incluida en la 0.51.4)
 
 - **La alerta "Bajaste de una serie a otra" a un brazo:** ya no aparece en la pausa para cambiar de lado ni cuando bajaste el peso a propósito. Antes, pasar de 22.5 kg × 10 a 20 kg × 8 con uno en reserva proponía 3:00 de descanso. Con menos peso solo avisa si ni así llegaste al mínimo del rango yendo al límite.
 - **Descanso:** "A la serie" entra en el anillo, también con la letra grande del sistema, y "Listo" queda solo en el botón. Arriba se ve el dibujo y el nombre del ejercicio que toca.
