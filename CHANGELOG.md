@@ -1,5 +1,31 @@
 # Changelog
 
+## 0.52.0 - 2026-12-22
+
+Rediseño de la interfaz: las mismas funciones, con otra forma de anotar y de moverse por la app.
+
+- **Se abre donde tocas:** peso, sueño y agua se anotan en una hoja que nace del mosaico que tocaste y vuelve a él al cerrarse, con Guardar siempre a la vista. Se cierra tocando fuera, bajándola o con el botón atrás. Antes el editor aparecía suelto debajo de los mosaicos.
+- **Peso con regla:** las rayas crecen al acercarse a la aguja y vibra suave en cada kilo entero. Tocar el número abre el teclado, y debajo dice cuánto cambió desde el último pesaje.
+- **Botella de agua:** el agua se inclina con el teléfono, entra con una ola y suelta unas burbujas al sumar un vaso.
+- **Al cumplir una meta:** una luz recorre una sola vez el anillo o el borde de la botella. Solo aparece si la cumples en ese momento, y pasarte de calorías en contra de tu plan no se celebra.
+- **Comida como un medidor:** las calorías del día en una barra hecha de lo que aportó cada macro, con la meta marcada si te pasaste, y cada macro con la suya. Marcar el día incompleto o de ayuno, o borrarlo, va en una lista, y borrar pregunta en la misma fila.
+- **Gráficos que se recorren:** desliza el dedo de lado para ver el valor de cada día, con una vibración suave en cada uno.
+- **Entreno:** la tarjeta del día muestra el cuerpo con lo que trabajas, la semana va en tramos (uno por sesión planeada) y, en plena sesión, las series del ejercicio se ven como una barra que se llena. "Borrar" en la sesión ahora dice "Descartar esta sesión".
+- **Pestañas en una pastilla flotante:** centrada, separada del borde, y nunca tapa el final de la página.
+- **Volver, siempre en el mismo sitio:** las pantallas que se abren encima llevan Volver y su nombre en una pastilla arriba a la izquierda, también en la web después de recargar (entonces lleva al Panel). En el entreno, otra a la derecha lleva el tiempo y la pausa.
+- **Un tinte por sección:** cada pestaña tiene su color suave arriba, que se va al bajar.
+- **Listas más limpias:** los íconos de las filas van sueltos, en su color; los cuadros de color quedan solo en los mosaicos.
+- Todo respeta "reducir movimiento" y los colores de cada tema.
+
+También:
+
+- **El dibujo del ejercicio cambia con suavidad:** en la ficha y en la sesión pasa de la posición inicial a la final sin saltos.
+- **Qué trabaja, en filas:** en la ficha del ejercicio cada músculo va en su fila, con "Principal" o "Ayuda", en vez de pastillas que bajaban de línea.
+- **Máquinas en libras, aunque anotes en kilos:** la app reconoce que 5.7, 7.9 y 10.2 kg son 12.5, 17.5 y 22.5 lb, arma la torre en libras exactas y solo sugiere pesos que existen. Al anotar, los botones van de placa en placa, y al preguntar por la máquina puedes decir si las placas están en kilos o en libras y si tiene palanca (por ejemplo, 5 lb en una torre de 10 en 10).
+- **Subir a la placa que sigue:** cuando el salto es muy grande para tus repeticiones, la app te deja en el mismo peso y te dice con cuántas repeticiones subir. Antes podía decir "Subes 1 kg" y proponer el mismo peso.
+- **Al bajar de peso, la app te sigue:** si a mitad del ejercicio pasas de 7.9 a 5.7 kg, las series que faltan se quedan en 5.7. Antes podía volver a pedir 7.9 kg × 1. La caída entre series ya no se mide entre pesos distintos si llegaste al mínimo del rango. "Muñequeras" ya no se parte en dos líneas.
+- **Máquina de cuello con sus pasos:** era el único ejercicio del catálogo que no los tenía.
+
 ## 0.51.4 - 2026-12-21
 
 Incluye la 0.51.1, la 0.51.2 y la 0.51.3, que solo se usaron en pruebas (la compilación 5103 está en la prueba cerrada de Google Play con el nombre 0.51.2).
