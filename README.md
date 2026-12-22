@@ -15,12 +15,20 @@ Gratis, sin cuentas, sin servidor y sin anuncios.
 
 <table>
   <tr>
-    <td align="center"><img src="pantallas/hoy.webp" alt="Panel con los gráficos de progreso" width="190" /><br /><sub><b>Panel</b></sub></td>
-    <td align="center"><img src="pantallas/sesion.webp" alt="Sesión de entreno con la carga sugerida" width="190" /><br /><sub><b>Entreno</b></sub></td>
-    <td align="center"><img src="pantallas/comida.webp" alt="El día de comida hora por hora" width="190" /><br /><sub><b>Comida</b></sub></td>
-    <td align="center"><img src="pantallas/semana.webp" alt="Lo comido de lunes a domingo" width="190" /><br /><sub><b>Tu semana</b></sub></td>
+    <td align="center"><img src="pantallas/hoy.webp" alt="Panel con las calorías que quedan y los anillos de macros" width="190" /><br /><sub><b>Panel</b></sub></td>
+    <td align="center"><img src="pantallas/sesion.webp" alt="Sesión de entreno con la carga sugerida y su porqué" width="190" /><br /><sub><b>Entreno</b></sub></td>
+    <td align="center"><img src="pantallas/comida.webp" alt="El día de comida con su barra de macros y cada comida a su hora" width="190" /><br /><sub><b>Comida</b></sub></td>
+    <td align="center"><img src="pantallas/estrategia.webp" alt="Trayectoria del peso hasta la meta con la fecha estimada" width="190" /><br /><sub><b>Estrategia</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="pantallas/peso.webp" alt="Hoja para anotar el peso con una regla que se desliza" width="190" /><br /><sub><b>Peso</b></sub></td>
+    <td align="center"><img src="pantallas/agua.webp" alt="Hoja del agua con una botella a la mitad" width="190" /><br /><sub><b>Agua</b></sub></td>
+    <td align="center"><img src="pantallas/ejercicio.webp" alt="Ficha del press de banca con los músculos que trabaja" width="190" /><br /><sub><b>Ejercicios</b></sub></td>
+    <td align="center"><img src="pantallas/semana.webp" alt="Tu semana: lo comido de lunes a domingo" width="190" /><br /><sub><b>Tu semana</b></sub></td>
   </tr>
 </table>
+
+<sub>Capturas de la 0.52.0, en preparación. La descarga es la última versión publicada.</sub>
 
 </div>
 
