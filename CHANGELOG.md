@@ -1,7 +1,28 @@
 # Changelog
 
-## Próxima versión
+## 0.52.1 - 2026-12-24
 
+- **¿Cómo llegas hoy?** Antes de la primera serie, la app pregunta tu energía y tus agujetas y mira cuánto dormiste. Si algo pide bajar, propone una serie menos por ejercicio; si se juntan dos señales, también cerca de 10 % menos de peso. Tú decides, y puedes volver a tu plan hasta anotar la primera serie. Un día suave no cuenta como estancarte. Se apaga en Mi rutina.
+- **Volver después de una pausa:** si llevas 3 semanas o más sin hacer un ejercicio, la app ya no te sube el peso. Retomas con el mismo, con 10 % menos desde las 6 semanas y con 20 % menos desde las 12, y subes desde ahí.
+- **Sueño con recomendaciones:** según tu última noche, tu semana y tus horarios, te dice qué hacer hoy: a qué hora acostarte, si te conviene entrenar más temprano o qué horario fijar primero.
+- **Tu meta de sueño:** elige entre 7 y 9 horas. Antes eran 8 para todos.
+- **Tu ciclo, con más detalle:** anota flujo, cólicos y antojos de un toque. Con dos ciclos o más, la app te dice lo que se repite en ti: si antes del periodo sueles pesar, comer o dormir distinto, y cuándo suelen empezar los cólicos.
+- **Anotar otra fecha del periodo:** ahora tocas el día en un calendario, sin escribir la fecha.
+- **Peso frente a tu ciclo pasado:** un dibujo pone tu peso de este ciclo sobre el del anterior, día por día, para distinguir el líquido de un cambio real.
+- **Anticonceptivo hormonal:** si usas uno, la app deja de estimar fases y de usarlas al leer tu peso.
+- **Cuándo consultar:** avisa si pasan 3 meses sin periodo anotado o si se repiten periodos muy largos o cólicos fuertes. No es un diagnóstico.
+- **Consejos de entreno por fase:** ya no sugieren subir cargas según el día del ciclo, porque la fuerza cambia poco entre fases. Mandan tus series.
+- **Ciclo sin anotar:** si pasó mucho desde el último periodo que anotaste, la app deja de suponer la fase en vez de quedarse en "fase lútea", y el cálculo de tu gasto ya no usa ese dato.
+- **Tu rango de series por músculo:** en Entreno, cada músculo muestra cuántas series llevas en los últimos 7 días y cuántas te van a ti. Antes se contaba desde el lunes, y al empezar la semana todo parecía poco. Empieza en 10 a 20 para todos y, con 8 semanas de entrenos, sale de tu fuerza: si subes con 8 series, no te pide más; si te estancas, te propone sumar o restar según lo que ya haces. Las series que la app suma o quita al empezar un entreno usan ese mismo rango.
+- **Recuperación por músculo:** el mapa del cuerpo también muestra qué músculos siguen cansados y cuánto les falta, según tus series y tu esfuerzo. Es una estimación. Si hoy toca uno de ellos, te lo dice antes de empezar.
+- **Por qué esta carga:** desde la serie que toca puedes ver qué hiciste la vez pasada, qué buscas hoy, cuántas series lleva ese músculo y a qué peso pasarás según cómo te vaya.
+- **Series por lado:** izquierda y derecha cuentan como una serie en los totales por músculo; antes contaban doble.
+- **Tu fuerza, últimas 4 semanas:** los kilos se muestran con un decimal; antes podían salir larguísimos (96.26666666666667 kg).
+- **Por qué cambió tu peso:** en Peso y tendencia, compara tu último pesaje con el anterior o con el de hace una semana. Te dice cuánto explica lo que comiste, cuánto suele ser agua y qué pudo moverlo: más carbohidratos o sal de lo habitual, tu ciclo, un entreno fuerte o dos básculas distintas. Es una estimación, y si falta comida anotada lo dice.
+- **Para cerrar el día:** en "Lo que te falta hoy", la app combina hasta tres alimentos que ya comes, con sus gramos, para llegar a tu meta sin pasarte. Si nada tuyo aporta grasas, suma palta o aceite de oliva y te avisa que no es de los tuyos. Los anotas todos de un toque.
+- **Comida según la hora:** al anotar, la app propone la comida más cercana a esa hora. Antes, con tres comidas al día, a las 6 de la tarde todavía decía almuerzo.
+- **Lo que se te queda corto:** en Nutrientes, con 7, 30 o 90 días, ves las vitaminas y minerales a los que no llegas y con qué alimentos cubrirlos, primero los tuyos. Necesita al menos 4 días completos y no opina si lo que anotas no trae el dato.
+- **Referencias para tu edad y tu sexo:** las vitaminas y los minerales se comparan con lo recomendado para ti. Antes a un hombre se le pedían 18 mg de hierro, que es lo de una mujer adulta; ahora son 8.
 - **La app te pregunta cómo es la máquina, una sola vez:** con un dibujo de cada una eliges si es de torre o de discos. Si es de torre, copias de 3 a 5 pesos de las placas, en kilos o en libras, y la app calcula los demás, también si sube disparejo (5, 10, 16, 21…). Los calculados salen en gris y se corrigen tocándolos, o solos si anotas otro peso dos veces.
 - **Si ya entrenaste en esa máquina,** te muestra los pesos que dedujo para que solo confirmes. Siempre puedes tocar "Ahora no" y cambiarlo después desde la tarjeta de la serie.
 - **Se guarda por gimnasio:** la misma máquina puede ser de torre en uno y de discos en otro.
