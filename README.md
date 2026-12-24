@@ -28,7 +28,7 @@ Gratis, sin cuentas, sin servidor y sin anuncios.
   </tr>
 </table>
 
-<sub>Capturas de la 0.52.0, en preparación. La descarga es la última versión publicada.</sub>
+<sub>Capturas de la interfaz nueva, que llega con la 0.52.1, en preparación. La descarga es la última versión publicada.</sub>
 
 </div>
 
