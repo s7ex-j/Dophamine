@@ -1,5 +1,16 @@
 # Changelog
 
+## Próxima versión
+
+- **La app te pregunta cómo es la máquina, una sola vez:** con un dibujo de cada una eliges si es de torre o de discos. Si es de torre, copias de 3 a 5 pesos de las placas, en kilos o en libras, y la app calcula los demás, también si sube disparejo (5, 10, 16, 21…). Los calculados salen en gris y se corrigen tocándolos, o solos si anotas otro peso dos veces.
+- **Si ya entrenaste en esa máquina,** te muestra los pesos que dedujo para que solo confirmes. Siempre puedes tocar "Ahora no" y cambiarlo después desde la tarjeta de la serie.
+- **Se guarda por gimnasio:** la misma máquina puede ser de torre en uno y de discos en otro.
+- **La prensa ya no pregunta por la torre:** las máquinas de discos (prensa, hack, palancas) no preguntan "¿La máquina no tiene 20 kg?" ni usan pesos de una torre, aunque no sepas cuánto pesan vacías. Suben y bajan por pares de discos, también al sugerir la sesión y en los botones de anotar.
+- **50 kg es 50, no 49.9:** la app calcula la torre en libras y escribe los kilos como los trae la placa (110 lb = 50 kg, 220 lb = 100 kg). Si tu máquina tiene los kilos redondeados (41, 45, 50), lo aprende de lo que anotas; y si escribes otro número en una placa, ese queda.
+- **Ves qué placa poner:** debajo de la serie dice "Placa de 110 lb", o "110 lb + palanca" cuando hace falta la palanca.
+- **Un solo cálculo para todo:** la sugerencia, el ajuste entre series, los botones y el calentamiento usan los mismos pesos de la máquina. Ya no dice "Subes 1 kg" con la misma carga: si el peso que sigue es un salto grande, dice con cuántas repeticiones subir. También en torres en kilos que no suben de 2.5 en 2.5.
+- **La caída entre series en máquinas de discos** cuenta el peso del carro o de la plataforma, no solo los discos.
+
 ## 0.52.0 - 2026-12-22
 
 Rediseño de la interfaz: las mismas funciones, con otra forma de anotar y de moverse por la app.
