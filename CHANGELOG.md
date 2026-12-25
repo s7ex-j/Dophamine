@@ -20,6 +20,7 @@
 - **Tu fuerza, últimas 4 semanas:** los kilos se muestran con un decimal; antes podían salir larguísimos (96.26666666666667 kg).
 - **Por qué cambió tu peso:** en Peso y tendencia, compara tu último pesaje con el anterior o con el de hace una semana. Te dice cuánto explica lo que comiste, cuánto suele ser agua y qué pudo moverlo: más carbohidratos o sal de lo habitual, tu ciclo, un entreno fuerte o dos básculas distintas. Es una estimación, y si falta comida anotada lo dice.
 - **Para cerrar el día:** en "Lo que te falta hoy", la app combina hasta tres alimentos que ya comes, con sus gramos, para llegar a tu meta sin pasarte. Si nada tuyo aporta grasas, suma palta o aceite de oliva y te avisa que no es de los tuyos. Los anotas todos de un toque.
+- **Sugerencias que sí ayudan:** "Lo que te falta hoy" ya no propone alimentos que cubren menos del 10 % de lo que falta, como pan francés para las grasas. Si ninguno de los tuyos alcanza, te lo dice.
 - **Comida según la hora:** al anotar, la app propone la comida más cercana a esa hora. Antes, con tres comidas al día, a las 6 de la tarde todavía decía almuerzo.
 - **Lo que se te queda corto:** en Nutrientes, con 7, 30 o 90 días, ves las vitaminas y minerales a los que no llegas y con qué alimentos cubrirlos, primero los tuyos. Necesita al menos 4 días completos y no opina si lo que anotas no trae el dato.
 - **Referencias para tu edad y tu sexo:** las vitaminas y los minerales se comparan con lo recomendado para ti. Antes a un hombre se le pedían 18 mg de hierro, que es lo de una mujer adulta; ahora son 8.
