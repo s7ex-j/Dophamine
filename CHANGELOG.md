@@ -23,6 +23,8 @@
 - **Comida según la hora:** al anotar, la app propone la comida más cercana a esa hora. Antes, con tres comidas al día, a las 6 de la tarde todavía decía almuerzo.
 - **Lo que se te queda corto:** en Nutrientes, con 7, 30 o 90 días, ves las vitaminas y minerales a los que no llegas y con qué alimentos cubrirlos, primero los tuyos. Necesita al menos 4 días completos y no opina si lo que anotas no trae el dato.
 - **Referencias para tu edad y tu sexo:** las vitaminas y los minerales se comparan con lo recomendado para ti. Antes a un hombre se le pedían 18 mg de hierro, que es lo de una mujer adulta; ahora son 8.
+- **Fechas en un calendario:** al corregir el día de un entreno, borrar datos por fechas o poner una fecha a tu meta, tocas el día en vez de escribirlo.
+- **Pantallas más limpias:** los días de tu rutina van en círculos con sus ejercicios, y las plantillas y el equipo de tu gimnasio, en listas.
 - **La app te pregunta cómo es la máquina, una sola vez:** con un dibujo de cada una eliges si es de torre o de discos. Si es de torre, copias de 3 a 5 pesos de las placas, en kilos o en libras, y la app calcula los demás, también si sube disparejo (5, 10, 16, 21…). Los calculados salen en gris y se corrigen tocándolos, o solos si anotas otro peso dos veces.
 - **Si ya entrenaste en esa máquina,** te muestra los pesos que dedujo para que solo confirmes. Siempre puedes tocar "Ahora no" y cambiarlo después desde la tarjeta de la serie.
 - **Se guarda por gimnasio:** la misma máquina puede ser de torre en uno y de discos en otro.
