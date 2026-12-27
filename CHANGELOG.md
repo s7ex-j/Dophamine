@@ -13,6 +13,12 @@
 - **Cuando dos causas empatan, lo dice:** si, por ejemplo, comiste y dormiste menos por igual, muestra las dos en vez de elegir una.
 - **Aprende de ti:** cuando baja tu fuerza, la app te pregunta qué crees que fue. Con tus respuestas ordena mejor las causas la próxima vez. Una respuesta mueve poco, puedes cambiarla y no sale de tu dispositivo.
 - **Todos mis datos, explicados** incluye todo esto.
+- **La fuerza, de un vistazo:** "Por qué bajó tu fuerza" empieza por la respuesta y pone tus últimas 8 semanas de fuerza sobre lo que cambió, día por día. Al tocar una causa se abre su dibujo, como un reloj con tus noches de antes y de ahora, y se resalta en qué días pasó. Con pocos entrenos muestra cuánto se apartó cada cosa de lo de siempre.
+- **Tu peso, por partes:** "Por qué cambió tu peso" dibuja el camino de un pesaje al otro: cuánto se explica por lo que comiste y cuánto parece agua.
+- **La carga, como un camino:** "Por qué esta carga" muestra de dónde vienes, dónde estás hoy y a qué peso irás la próxima vez según cómo te vaya.
+- **Izquierda y derecha** compara los dos lados con barras que salen del centro, y la nota de dolor ocupa menos.
+- **Movimiento más claro:** en los selectores, la marca se desliza hasta lo que eliges. Al sumar agua o comida cambian solo los dígitos distintos, y las cifras aparecen con su valor en vez de contar desde cero. Lo que se despliega se abre y se cierra con suavidad, y al borrar una fila las de abajo suben a su lugar. Todo se detiene si tu teléfono pide reducir el movimiento.
+- **Animaciones más ligeras:** las cifras ya no se redibujan en cada cuadro, y las barras y las líneas se mueven sin recalcular la pantalla.
 
 ## 0.52.1 - 2026-12-24
 
