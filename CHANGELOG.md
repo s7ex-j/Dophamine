@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.53.0 - 2026-12-26
+
+- **Por qué bajó tu fuerza:** si tus cargas bajan de verdad, Entreno te dice cuánto, en qué ejercicios y qué es lo más probable: comiste menos, dormiste menos, más series de lo normal, una pausa, mucha más actividad o poca energía. También te dice qué no parece ser y qué hacer. Son pistas, no una prueba. También sale en Cargas, en el resumen de tu último entreno.
+- **No anotar no es no comer:** un día sin comida anotada nunca cuenta como 0 kcal. Si casi no anotaste, la app te dice que no sabe cuánto comiste y mira si tu peso da una pista.
+- **La semana de descarga, solo cuando ayuda:** antes se proponía ante cualquier bajada. Ahora sale si es cansancio o si no se ve otra causa. Los días suaves, las descargas, dejar el cinturón, cambiar de repeticiones o no anotar el RIR ya no parecen una bajada.
+- **Izquierda y derecha:** en los ejercicios de un lado ves la fuerza de cada uno, cuánta diferencia hay y si se va cerrando. Hasta un 10 % es normal; si pasa de ahí varias sesiones seguidas, te dice por dónde empezar.
+- **Empezar por la derecha:** en las opciones de un ejercicio por lado eliges con cuál empezar, y la próxima vez se repite. Si tu lado débil siempre va segundo, la app te lo dice.
+- **Me duele al hacerlo:** anota el dolor en las opciones del ejercicio, con el lado si va por lado. Si esa fuerza baja, no te pide recuperarla ni igualar los lados. No es un diagnóstico y no se envía a tu entrenador.
+- **Cada entreno recuerda su gimnasio:** los kilos de una máquina ya no se comparan con los de otro gimnasio al ver si bajó tu fuerza.
+- **Aviso temprano:** si casi todos tus ejercicios bajan a la vez, la app te lo dice desde la primera semana, sin esperar dos. Un solo mal día no cuenta.
+- **Cuando dos causas empatan, lo dice:** si, por ejemplo, comiste y dormiste menos por igual, muestra las dos en vez de elegir una.
+- **Aprende de ti:** cuando baja tu fuerza, la app te pregunta qué crees que fue. Con tus respuestas ordena mejor las causas la próxima vez. Una respuesta mueve poco, puedes cambiarla y no sale de tu dispositivo.
+- **Todos mis datos, explicados** incluye todo esto.
+
 ## 0.52.1 - 2026-12-24
 
 - **¿Cómo llegas hoy?** Antes de la primera serie, la app pregunta tu energía y tus agujetas y mira cuánto dormiste. Si algo pide bajar, propone una serie menos por ejercicio; si se juntan dos señales, también cerca de 10 % menos de peso. Tú decides, y puedes volver a tu plan hasta anotar la primera serie. Un día suave no cuenta como estancarte. Se apaga en Mi rutina.
