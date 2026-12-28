@@ -1,5 +1,12 @@
 # Changelog
 
+## Por publicar
+
+- **Tu PC, siempre al día:** vincula tu computadora con un código QR, una sola vez y sin cuenta. Después abres la página y ya están tus datos, aunque el teléfono esté en otra red. La copia va cifrada y solo tu PC puede abrirla. La quitas cuando quieras desde Más → Conectar con la web.
+- **Panel nuevo en la computadora:** una portada con tu resumen y un apartado para cada cosa: peso, comida, entreno, sueño, bienestar e historial. Usa el mismo tema que tu teléfono.
+- **Dophamine para Windows:** el mismo panel como programa, con su ícono y su ventana, sin abrir el navegador.
+- **Cronómetro flotante, rediseñado (Android):** sobre otras apps ahora ves una esfera con relieve en lugar de una caja. En el descanso, el aro se vacía; en los últimos 10 segundos el número crece, y al terminar se llena de color con "A la serie". Durante la serie es un segundero. Usa los colores de tu tema. Se arrastra y se toca para volver a la app, como antes.
+
 ## 0.53.0 - 2026-12-26
 
 - **Por qué bajó tu fuerza:** si tus cargas bajan de verdad, Entreno te dice cuánto, en qué ejercicios y qué es lo más probable: comiste menos, dormiste menos, más series de lo normal, una pausa, mucha más actividad o poca energía. También te dice qué no parece ser y qué hacer. Son pistas, no una prueba. También sale en Cargas, en el resumen de tu último entreno.
