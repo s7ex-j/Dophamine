@@ -11,6 +11,8 @@
 - **Hábitos en una sola vista:** cuántos compromisos cumples al día y los seis en una lista, del más firme al más flojo, con cada día marcado.
 - **Chequeo con una cara:** deslizas y la cara cambia contigo. En Bienestar, el mes se pinta con tu ánimo y al tocar un día ves lo que anotaste.
 - **Recordatorios de un vistazo:** arriba, el próximo aviso y tu día en una línea; debajo, una lista donde cada aviso abre sus opciones.
+- **La semana, de lunes a domingo:** la tira de fechas del Panel y de Comida empieza en lunes. Los días que aún no llegan se ven apagados, y con las flechas pasas a la semana anterior o a la siguiente.
+- **La silueta de Entreno, de lunes a domingo:** cuenta las series de la semana en curso y empieza de cero cada lunes, en lugar de los últimos 7 días. El recuadro sigue siendo tu rango para la semana completa. El panel de la computadora cuenta igual, para que veas el mismo número en los dos. La recuperación de cada músculo y las series que la app suma o quita al empezar un entreno no cambian.
 - **Tu mes:** las horas de sueño ya no se parten en dos renglones.
 - **Récords bien contados:** las series de más de 12 repeticiones no se tomaban en cuenta, así que 57 × 11 salía como récord y 57 × 14 no. Ahora cuenta toda serie, se compara con todo tu historial y con lo que ya hiciste hoy, y el aviso del entreno coincide con el resumen.
 - **Tus ejercicios en 3D (por ahora solo en la web):** en Mi rutina se descargan solo los de tu rutina, con el peso a la vista antes de aceptar, y quedan guardados para verlos sin conexión. En cada ejercicio, «Ver en 3D» lo muestra girando, en cámara lenta y con sus errores comunes.
