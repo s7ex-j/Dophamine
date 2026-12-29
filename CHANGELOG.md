@@ -6,6 +6,15 @@
 - **Panel nuevo en la computadora:** una portada con tu resumen y un apartado para cada cosa: peso, comida, entreno, sueño, bienestar e historial. Usa el mismo tema que tu teléfono.
 - **Dophamine para Windows:** el mismo panel como programa, con su ícono y su ventana, sin abrir el navegador.
 - **Cronómetro flotante, rediseñado (Android):** sobre otras apps ahora ves una esfera con relieve en lugar de una caja. En el descanso, el aro se vacía; en los últimos 10 segundos el número crece, y al terminar se llena de color con "A la serie". Durante la serie es un segundero. Usa los colores de tu tema. Se arrastra y se toca para volver a la app, como antes.
+- **Medidas sobre tu cuerpo:** cada medida aparece en su lugar del cuerpo, con lo que cambió desde la primera. Tocas una para anotarla con la regla y debajo ves su recorrido.
+- **Racha y logros con medallas:** Term va junto a tu racha y al camino de sus niveles. Los logros conseguidos son medallas con relieve; los que faltan muestran cuánto llevas.
+- **Hábitos en una sola vista:** cuántos compromisos cumples al día y los seis en una lista, del más firme al más flojo, con cada día marcado.
+- **Chequeo con una cara:** deslizas y la cara cambia contigo. En Bienestar, el mes se pinta con tu ánimo y al tocar un día ves lo que anotaste.
+- **Recordatorios de un vistazo:** arriba, el próximo aviso y tu día en una línea; debajo, una lista donde cada aviso abre sus opciones.
+- **Tu mes:** las horas de sueño ya no se parten en dos renglones.
+- **Récords bien contados:** las series de más de 12 repeticiones no se tomaban en cuenta, así que 57 × 11 salía como récord y 57 × 14 no. Ahora cuenta toda serie, se compara con todo tu historial y con lo que ya hiciste hoy, y el aviso del entreno coincide con el resumen.
+- **Tus ejercicios en 3D (por ahora solo en la web):** en Mi rutina se descargan solo los de tu rutina, con el peso a la vista antes de aceptar, y quedan guardados para verlos sin conexión. En cada ejercicio, «Ver en 3D» lo muestra girando, en cámara lenta y con sus errores comunes.
+- **Si haces lo que la app te propone, ya no te dice que perdiste fuerza:** el aviso de descansar más sale solo cuando quedas por debajo de lo propuesto.
 
 ## 0.53.0 - 2026-12-26
 

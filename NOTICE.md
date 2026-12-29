@@ -55,6 +55,14 @@ Images and GIFs from Gym Visual (used by other open projects such as openGym or
 `hasaneyldrm/exercises-dataset`) are **not** included: they are licensed to those projects
 only. Using them would need a separate license from Gym Visual (https://gymvisual.com/).
 
+# 3D exercises
+
+The 3D viewer (`src/features/exercises/three-d/player/`) and the 3D clips, bodies and equipment it downloads on
+request come from [TalktoFit 3D exercises](https://github.com/cihataykas/talktofit-3d-exercises), MIT License,
+Copyright (c) 2026 Mustafa Cihat Aykaş. Gym machines come from [gym3d](https://github.com/devteamdrew/gym3d), MIT
+License, Copyright (c) 2026 devteamdrew. Full texts: `src/features/exercises/three-d/player/LICENSE.txt`.
+The viewer uses [three.js](https://threejs.org), MIT License.
+
 # Body map
 
 The front and back body drawings of the weekly muscle map come from
